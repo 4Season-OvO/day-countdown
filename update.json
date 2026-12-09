@@ -1,6 +1,6 @@
 {
     "version":  "1.66.0",
-    "url":  "https://github.com/4Season-OvO/day-countdown/releases/download/untagged-27fde6260d8b8f2d4466/DayCountdown-1.66.0-friends.zip",
+    "url":  "https://github.com/4Season-OvO/day-countdown/releases/download/v1.66.0-1/DayCountdown-1.66.0-friends.zip",
     "sha256":  "A429FC10CB624381A1A2A4AAC1971F2FC78267533CA7F8E3844F93AE21753B2B",
-    "notes":  "Exact solar terms"
+    "notes":  "Exact solar terms; JSON config; group styles; dialog DPI."
 }
