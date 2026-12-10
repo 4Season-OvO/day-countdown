@@ -1,6 +1,6 @@
 {
-    "version":  "1.66.2",
-    "url":  "https://github.com/4Season-OvO/day-countdown/releases/download/v1.66.2/DayCountdown-1.66.2-friends.zip",
-    "sha256":  "04C7A40ACBEA70AB94B54491E520E6238E3BE2AEDACCBCB68944813E883FFE3E",
-    "notes":  "Proxy bypass for updates; exact solar terms."
+    "version":  "1.67.0",
+    "url":  "https://github.com/4Season-OvO/day-countdown/releases/download/v1.67.0/DayCountdown-1.67.0-friends.zip",
+    "sha256":  "5C02E7D795730389C6EEB7E0C5ED88D0C318BD7B126BF989172EC2032F81296D",
+    "notes":  "Styles, reminder history, timezone and DPI checks."
 }
