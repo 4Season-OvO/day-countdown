@@ -1,6 +1,6 @@
 {
-    "version":  "1.68.0",
-    "url":  "https://github.com/4Season-OvO/day-countdown/releases/download/v1.68.0/DayCountdown-1.68.0-friends.zip",
-    "sha256":  "70B3C7172DD263A13F08F81FC23497EBCA47B1971B7463B9F2BC402FEE9F54B6",
-    "notes":  "Timer clickable hours/minutes/seconds."
+    "version":  "1.68.3",
+    "url":  "https://github.com/4Season-OvO/day-countdown/releases/download/v1.68.3/DayCountdown-1.68.3-friends.zip",
+    "sha256":  "6785F46C6650DB5AACD7C2ACD451FC763B2FE4500E4137820C7417ABD2DD2620",
+    "notes":  "Timer fullscreen, half-hour and DST timezones."
 }
