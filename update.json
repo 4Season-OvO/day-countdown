@@ -1,6 +1,6 @@
 {
-    "version":  "1.69.1",
-    "url":  "https://github.com/4Season-OvO/day-countdown/releases/download/v1.69.1/DayCountdown-1.69.1-friends.zip",
-    "sha256":  "010547BF17E3A0759DDEAB78CEBB16F3633A7D78BF560C6F75B1701F7699BE16",
-    "notes":  "Fixed 150% DPI font fit, footer truncation and card clipping."
+    "version":  "1.69.2",
+    "url":  "https://github.com/4Season-OvO/day-countdown/releases/download/v1.69.2/DayCountdown-1.69.2-friends.zip",
+    "sha256":  "9818AF352B30D02B68FCD50CAF0D7AE61E16AFAB297F68498A8DFAC33C076008",
+    "notes":  "Security audit fixes: safe update extraction, HTTPS/SHA enforcement, uninstall data backup, config consistency and DPI cleanup."
 }
